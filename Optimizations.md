@@ -1,5 +1,6 @@
 # General
 * do not change shape of JavaScript value.
+* https://github.com/petkaantonov/bluebird/wiki/Optimization-killers
 
 # Switch-case
 Outdated since https://github.com/v8/v8/commit/b0bcee3e62f67d2cf5cc8627a47accce42981605.
